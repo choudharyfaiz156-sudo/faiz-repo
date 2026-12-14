@@ -1,5 +1,5 @@
-From nginx:alpine
-
-copy ./user/share/nginx/html
-
+cat > Dockerfile <<'EOF'
+FROM nginx:alpine
+COPY index.html /usr/share/nginx/html/index.html
 EXPOSE 80
+EOF
