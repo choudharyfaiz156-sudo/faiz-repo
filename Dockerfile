@@ -1,3 +1,5 @@
-FROM nginx:alpine
-COPY index.html /usr/share/nginx/html/index.html
-EXPOSE 80
+FROM nginxinc/nginx-unprivileged:alpine
+
+COPY . /usr/share/nginx/html
+
+EXPOSE 8080
